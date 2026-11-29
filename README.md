@@ -1,8 +1,8 @@
-# Reversi
+# Reversi PvP
 
-Reversi written entirely in CSS. Minimal HTML, zero JavaScript.
+Two-player Reversi written entirely in CSS. Minimal HTML, zero JavaScript.
 
-**[Play it here](https://surahotoke.github.io/Reversi)** (requires Chrome 157 or later)
+**[Play it here](https://surahotoke.github.io/Reversi-pvp)** (requires Chrome 157 or later)
 
 ## Files
 
@@ -17,6 +17,7 @@ Reversi written entirely in CSS. Minimal HTML, zero JavaScript.
 ## Notes
 
 - It works even with JavaScript turned off in the browser settings.
+- Two players take turns on the same screen. There is no computer opponent.
 
 ## Links
 

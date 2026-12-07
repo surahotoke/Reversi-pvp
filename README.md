@@ -21,5 +21,7 @@ Two-player Reversi written entirely in CSS. Minimal HTML, zero JavaScript.
 
 ## Links
 
+- With a computer opponent: [Reversi](https://github.com/surahotoke/Reversi)
+- How it works (article in Japanese): [Zenn](https://zenn.dev/jigjp_engineer/articles/0e3b2336d9f95a)
 - Previous version: [Reversi-legacy](https://github.com/surahotoke/Reversi-legacy)
 - License: [MIT](LICENSE)

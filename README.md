@@ -2,6 +2,8 @@
 
 Two-player Reversi written entirely in CSS. Minimal HTML, zero JavaScript.
 
+<img width="360" alt="Playing a game, including a pass and the final result" src="https://github.com/user-attachments/assets/ffc7afdf-f492-474f-8919-6b7b57962ae6">
+
 **[Play it here](https://surahotoke.github.io/Reversi-pvp)** (requires Chrome 157 or later)
 
 ## Files
